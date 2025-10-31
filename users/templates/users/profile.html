@@ -1,0 +1,23 @@
+{% extends 'base.html' %} 
+
+{% block content %}
+
+
+<div class="center">
+	<form method="POST" enctype="multipart/form-data" class="card">
+    {% csrf_token %}
+
+    <label for="id_username">Username:</label>
+    {{ user_form.username }}
+
+    <label for="id_email">Email Address:</label>
+    {{ user_form.email }}
+
+    <label for="id_avatar">Avatar:</label>
+    {{ profile_form.avatar }}
+
+    <button type="submit" class="btn btn-primary full-width">Update Profile</button>
+</form>
+</div>
+
+{% endblock content %}
